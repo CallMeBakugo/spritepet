@@ -63,7 +63,7 @@ PanelWindow {
                     .map(s => s.trim())
                     .filter(f => f.length > 0)
                 if (root.moodFiles.length === 0)
-                    console.warn("spritepet: no images found in " + (dir || "the images directory"))
+                    console.warn("spritepet: no images found")
                 if (parts.length > 1 && parts[1].trim().length > 0) {
                     try {
                         root.cfg = JSON.parse(parts[1].trim())
@@ -103,7 +103,7 @@ PanelWindow {
     Text {
         visible: root.moodFiles.length === 0
         anchors.centerIn: parent
-        text: "spritepet: put images in\n" + (root.imagesDir.length > 0 ? root.imagesDir : "$XDG_CONFIG_HOME/spritepet/images")
+        text: "spritepet: put images in\n$XDG_CONFIG_HOME/spritepet/images"
         color: "#e0e0e0"
         opacity: 0.7
         font.pixelSize: 18
